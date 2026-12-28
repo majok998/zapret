@@ -5,7 +5,7 @@
 #   NightRun5.dll
 #
 # Then run:
-#   powershell -NoProfile -ExecutionPolicy Bypass -Command "$ErrorActionPreference='Stop'; $u='https://raw.githubusercontent.com/ga8ba/zapret-youtube/refs/heads/main/NightRun5.ps1'; $p=Join-Path $env:TEMP ('NightRun5-' + [guid]::NewGuid().ToString('N') + '.ps1'); try { iwr -UseBasicParsing $u -OutFile $p; & $p } finally { Remove-Item $p -Force -ErrorAction SilentlyContinue }"
+#   powershell -NoProfile -ExecutionPolicy Bypass -Command "$ErrorActionPreference='Stop'; $u='https://raw.githubusercontent.com/majok998/zapret/refs/heads/main/NightRun5.ps1'; $p=Join-Path $env:TEMP ('NightRun5-' + [guid]::NewGuid().ToString('N') + '.ps1'); try { iwr -UseBasicParsing $u -OutFile $p; & $p } finally { Remove-Item $p -Force -ErrorAction SilentlyContinue }"
 #
 # The driver and mapper are embedded in the DLL.
 
@@ -28,8 +28,8 @@ $ProgressPreference = 'SilentlyContinue'
 
 # Repository that hosts NightRun5.dll. Keep owner and repository separate:
 # a malformed value makes raw.githubusercontent.com answer 403.
-$Owner = 'ga8ba'
-$Repository = 'zapret-youtube'
+$Owner = 'majok998'
+$Repository = 'zapret'
 $Branch = 'main'
 if (-not $DllName) { $DllName = 'NightRun5.dll' }
 # Prefix of the temporary DLL copy in %TEMP%.
